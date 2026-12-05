@@ -1,4 +1,4 @@
-# Jane Street Real-Time Market Data Forecasting – 1. Mérföldkő
+# Jane Street Real-Time Market Data Forecasting – 2. Mérföldkő
 
 ## Csapat adatok
 **Csapat neve:** Csipet csapat  
@@ -27,3 +27,7 @@ A mérföldkőhöz tartozó kód, adatelemzés (EDA), adat-előkészítés és a
 2. **Feltáró adatelemzés (EDA):** Célváltozó (`responder_6`) statisztikai mutatói (volatilitás, ferdeség, csúcsosság, VaR), eloszlásvizsgálat és korrelációs analízis.
 3. **Feature Engineering és Adat-előkészítés:** Időbeli (kronologikus) felbontás a look-ahead bias elkerülésére, robusztus skálázás és kategorikus változók kódolása.
 4. **Modell architektúra:** Többágú Keras neurális hálózat entitás-beágyazással (Entity Embedding) és strukturált jellemzőkkel.
+5. **Modell tanítása:** Súlyozott MSE-veszteség, korai leállítás és a tanulási ráta automatikus csökkentése a validációs eredmények alapján.
+6. **Kiértékelés:** Kronologikusan elkülönített tesztadaton súlyozott, nulla átlaghoz viszonyított R², korreláció, irányhelyesség, MAE és RMSE számítása, valamint az eredmények ábrázolása.
+
+A tanítás és a kiértékelés a [`Csipet_csapat_2nd_milestone.ipynb`](./Csipet_csapat_2nd_milestone.ipynb) Jupyter notebookban található.
